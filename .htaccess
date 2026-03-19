@@ -1,0 +1,6 @@
+Options +FollowSymLinks
+RewriteEngine On
+
+# Redirigir TODO el tráfico de la raíz a la carpeta public
+RewriteCond %{REQUEST_URI} !^/diseño/public/
+RewriteRule ^(.*)$ /diseño/public/$1 [L,QSA]
